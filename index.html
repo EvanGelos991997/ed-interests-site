@@ -4,99 +4,51 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ED Interests LLC</title>
-  <meta name="description" content="ED Interests LLC is a Texas company that builds software and apps. Its first product is TeeLodge, a golf scoring and settle-up app for groups of friends.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>E</text></svg>">
-  <style>
-    :root {
-      color-scheme: light;
-      --bg: #f6f4ef;
-      --fg: #111111;
-      --muted: #3a3a3a;
-      --line: #d7d3c8;
-      --link: #0b3d91;
-      --link-hover: #082c69;
-    }
-
-    * { box-sizing: border-box; }
-
-    html, body {
-      margin: 0;
-      padding: 0;
-      background: var(--bg);
-      color: var(--fg);
-      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
-      line-height: 1.6;
-      font-size: 18px;
-    }
-
-    body {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-
-    main {
-      width: min(40rem, calc(100% - 2.5rem));
-      margin: 0 auto;
-      padding: 4.5rem 0 3rem;
-      flex: 1;
-    }
-
-    h1 {
-      margin: 0 0 1.25rem;
-      font-size: clamp(2rem, 5vw, 2.75rem);
-      font-weight: 650;
-      letter-spacing: -0.02em;
-      line-height: 1.15;
-    }
-
-    p {
-      margin: 0 0 1.1rem;
-      color: var(--muted);
-      max-width: 36rem;
-    }
-
-    a {
-      color: var(--link);
-      text-decoration-thickness: 1.5px;
-      text-underline-offset: 0.15em;
-    }
-
-    a:hover,
-    a:focus-visible {
-      color: var(--link-hover);
-    }
-
-    .contact {
-      margin-top: 2rem;
-      padding-top: 1.25rem;
-      border-top: 1px solid var(--line);
-    }
-
-    .contact p { margin-bottom: 0.35rem; }
-
-    footer {
-      width: min(40rem, calc(100% - 2.5rem));
-      margin: 0 auto;
-      padding: 0 0 2.5rem;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    footer p { margin: 0; }
-  </style>
+  <meta name="description" content="ED Interests LLC is a Texas limited liability company based in Houston, building software and mobile apps. Its first product is TeeLodge, a golf scoring and settle-up app for groups of friends.">
+  <link rel="canonical" href="https://edinterests.com/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
+  <header>
+    <nav aria-label="Primary">
+      <a class="brand" href="/" aria-current="page">ED Interests LLC</a>
+      <ul>
+        <li><a href="/" aria-current="page">Home</a></li>
+        <li><a href="/products/">Products</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
   <main>
     <h1>ED Interests LLC</h1>
-    <p>ED Interests LLC is a Texas company that builds software and apps. Its first product is <a href="https://teelodge.app">TeeLodge</a>, a golf scoring and settle-up app for groups of friends.</p>
-    <div class="contact">
+    <p class="lede">ED Interests LLC is a Texas limited liability company based in Houston. We build software and mobile apps, with a focus on simple, useful tools.</p>
+
+    <h2>Products</h2>
+    <div class="product">
+      <h3>TeeLodge</h3>
+      <p><a href="https://teelodge.app">TeeLodge</a> is a golf scoring and settle-up app for groups of friends. It supports scoring for games such as Wolf and skins, and shows who owes whom at the end of the round.</p>
+      <p><a href="/products/">Learn more about TeeLodge</a></p>
+    </div>
+
+    <h2>About</h2>
+    <p>ED Interests LLC was formed in Texas in 2026 and founded by Evan Diamantaras in Houston. The company builds software and apps designed to be straightforward and useful. <a href="/about/">More about the company</a></p>
+
+    <div class="contact-block">
       <p>Contact: <a href="mailto:evan@edinterests.com">evan@edinterests.com</a></p>
       <p>Houston, Texas</p>
     </div>
   </main>
   <footer>
-    <p>&copy; 2026 ED Interests LLC</p>
+    <div class="footer-row">
+      <p>&copy; 2026 ED Interests LLC</p>
+      <ul>
+        <li><a href="/privacy/">Privacy Policy</a></li>
+        <li><a href="/terms/">Terms</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
   </footer>
 </body>
 </html>
